@@ -1,5 +1,3 @@
-Welcome to the luarocks wiki!
-
 So, you followed the installation instructions (either on [[Installation instructions for Unix|Unix]] or [[Installation instructions for Windows|Windows]]) and now you have LuaRocks installed in your machine. Now you probably want to install some rocks (packages containing Lua modules) and use them in your Lua code. 
 
 For LuaRocks to function properly, we have a quick checklist to go through first:
