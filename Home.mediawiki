@@ -138,3 +138,22 @@ luarocks show luasocket
 ```
 
 
+```
+mkdir: cannot create directory ‘/home/ubuntu/.cache/luarocks/https___raw.githubusercontent.com_torch_rocks_master’: Permission denied
+mkdir: cannot create directory ‘/home/ubuntu/.cache/luarocks/https___raw.githubusercontent.com_torch_rocks_master’: Permission denied
+mkdir: cannot create directory ‘/home/ubuntu/.cache/luarocks/https___raw.githubusercontent.com_torch_rocks_master’: Permission denied
+Warning: Failed searching manifest: Failed creating temporary cache directory /home/ubuntu/.cache/luarocks/https___raw.githubusercontent.com_torch_rocks_master
+mkdir: cannot create directory ‘/home/ubuntu/.cache/luarocks/https___raw.githubusercontent.com_rocks-moonscript-org_moonrocks-mirror_master’: Permission denied
+mkdir: cannot create directory ‘/home/ubuntu/.cache/luarocks/https___raw.githubusercontent.com_rocks-moonscript-org_moonrocks-mirror_master’: Permission denied
+mkdir: cannot create directory ‘/home/ubuntu/.cache/luarocks/https___raw.githubusercontent.com_rocks-moonscript-org_moonrocks-mirror_master’: Permission denied
+Warning: Failed searching manifest: Failed creating temporary cache directory /home/ubuntu/.cache/luarocks/https___raw.githubusercontent.com_rocks-moonscript-org_moonrocks-mirror_master
+```
+
+First, execute this command:
+
+sudo chown -R $(whoami) ~/.cache
+
+After that, your issues are fixed.
+
+
+
